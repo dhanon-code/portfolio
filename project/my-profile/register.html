@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device width, initial-scale=1.0">
+    <title>สมัครชมรม</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <p><a href="../../index.html">กลับหน้าพอร์ต</a></p>
+<header>
+    <h1>สมัครชมรม</h1>
+</header>
+<nav>
+    <a href="index.html">โปรไฟล์</a>
+    <a href="register.html">สมัครชมรม</a>
+</nav>
+<main>
+  <form method ="get">
+    <label for="fullname">ชื่อ-นามสกุล</label>
+    <input type="text" id="fullname" name="fullname" required>
+
+    <label for="Email">อีเมล</label>
+    <input type="email" name="email" id="email" required>
+    <p>ชั้นเรียน:
+      <input type="radio" id="m4" name="grade" value="m4" required>
+      <label for="m4">ม.4</label>
+      <input type="radio" id="m5" name="grade" value="m5">
+      <label for="m5">ม.5</label>
+    <label for="time">ว่างเวลาไหน</label>
+      <select id="time" name="time">
+      <option value="mon">จันทร์ หลังเลิกเรียน</option>
+      <option value="wed">พุธ หลังเลิกเรียน</option>
+      <option value="sat">เสาร์ ช่วงเช้า</option>
+      </select>
+    </p>
+  <p>
+    <p class="whythisclub"><label for="reason">ทำไมอยากเข้าชมรมนี้</label></p>
+    <textarea id="reason" name="reason" rows="4" cols="40"></textarea>
+  </p>
+  <button type="submit">ส่งใบสมัคร</button>
+  </form>
+
+</main>
+    <footer>
+        <p id="contact">dhanon.khong@dome.tu.ac.th</p>
+    </footer>
+</body>
+
+</html>

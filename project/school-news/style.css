@@ -1,0 +1,134 @@
+  * {
+      box-sizing: border-box;
+  }
+
+  img {
+      max-width: 100%;
+      height: auto;
+  }
+
+  body {
+      margin: 0;
+      font-family: sans-serif;
+  }
+
+  nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+  }
+
+  nav a {
+      color: white;
+      text-decoration: none;
+  }
+
+  nav a :hover {
+      color: orange;
+  }
+
+  .cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      padding: 16px;
+  }
+
+  .layout {
+      display: grid;
+      gap: 1.5rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem;
+  }
+
+  .site-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0, 5rem;
+      padding: 0.75rem 1rem;
+      background: #0b6fa4;
+      color: white;
+  }
+
+  .logo {
+      color: white;
+      font-size: 1.25rem;
+      font-weight: bold;
+      text-decoration: none;
+  }
+
+  .card {
+      display: flex;
+      flex-direction: column;
+      padding: 1rem;
+      background: white;
+      border-radius: 8px;
+  }
+
+  .news {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+  }
+
+
+
+  .card .btn {
+      text-decoration: none;
+      margin-top: auto;
+      align-self: flex-start;
+      padding: 0.5rem 1rem;
+      background: orange;
+      color: white;
+      border-radius: 4px;
+  }
+
+  .sidebar {
+      align-self: start;
+      padding: 1rem;
+      background: #eaf3f9;
+      border-radius: 8px;
+  }
+
+  footer {
+      padding: 1rem;
+      text-align: center;
+      background: #eaf3f9;
+  }
+
+  .news article {
+      padding: 16px;
+      background: #eaf3f9;
+      border-radius: 8px;
+  }
+
+  @media (min-width: 768px) {
+    /*นำAIมาช่วยเขียนเปลี่ยนจาก grid-template-columns: 2fr 1fr; เป็น grid-template-columns: repeat(2, 1fr);*/
+      .news {
+          grid-template-columns: repeat(2, 1fr);
+      }
+/*นำAIมาช่วยเขียน*/
+      .news .big {
+          grid-column: span 2;
+      }
+  }
+
+  @media (min-width: 1280px) {
+    .layout{
+        grid-template-columns: 3fr 1fr;
+    }
+      .news {
+          grid-template-columns: repeat(3, 1fr);
+          gap: 20px;
+      }
+
+      .news .big {
+          grid-column: span 2;
+      }
+  }
